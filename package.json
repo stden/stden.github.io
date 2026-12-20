@@ -1,0 +1,8 @@
+{
+  "name": "stden.github.io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint ."
+  }
+}

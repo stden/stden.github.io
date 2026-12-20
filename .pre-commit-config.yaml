@@ -1,0 +1,29 @@
+repos:
+  - repo: local
+    hooks:
+      - id: eslint
+        name: eslint
+        entry: eslint
+        language: system
+        types_or: [javascript]
+        files: '\.(js|mjs|cjs)$'
+      - id: yamllint
+        name: yamllint
+        entry: yamllint
+        language: system
+        types: [yaml]
+      - id: actionlint
+        name: actionlint
+        entry: actionlint
+        language: system
+        files: '^\.github/workflows/.*\.ya?ml$'
+      - id: typos
+        name: typos
+        entry: typos
+        language: system
+        types: [text]
+      - id: git-diff-check
+        name: git diff --check
+        entry: git diff --check
+        language: system
+        pass_filenames: false

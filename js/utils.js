@@ -9,7 +9,7 @@ export const copyToClipboard = async (text) => {
             }
         }));
         return true;
-    } catch (e) {
+    } catch {
         window.dispatchEvent(new CustomEvent('show-toast', {
             detail: {
                 message: 'Ошибка при копировании',
@@ -35,7 +35,7 @@ export const encodeBase64 = (text) => {
     try {
         return btoa(unescape(encodeURIComponent(text)));
     } catch (e) {
-        throw new Error('Ошибка при кодировании в Base64');
+        throw new Error('Ошибка при кодировании в Base64', { cause: e });
     }
 };
 
@@ -43,7 +43,7 @@ export const decodeBase64 = (text) => {
     try {
         return decodeURIComponent(escape(atob(text)));
     } catch (e) {
-        throw new Error('Ошибка при декодировании из Base64');
+        throw new Error('Ошибка при декодировании из Base64', { cause: e });
     }
 };
 
@@ -53,7 +53,7 @@ export const formatJSON = (jsonString) => {
         const parsed = JSON.parse(jsonString);
         return JSON.stringify(parsed, null, 2);
     } catch (e) {
-        throw new Error('Неверный формат JSON');
+        throw new Error('Неверный формат JSON', { cause: e });
     }
 };
 

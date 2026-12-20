@@ -145,7 +145,7 @@ document.addEventListener('alpine:init', () => {
                     message: 'Хэши успешно сгенерированы',
                     type: 'success'
                 });
-            } catch (e) {
+            } catch {
                 this.$dispatch('show-toast', {
                     message: 'Ошибка при генерации хэшей',
                     type: 'error'
