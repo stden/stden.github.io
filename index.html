@@ -6,66 +6,50 @@
     <link rel="icon" href="favicon.ico">
     <title>Denis Stepulenok — Senior Software Engineer | Java &amp; Distributed Systems</title>
     <meta name="description" content="Senior Software Engineer in Tallinn, Estonia specialising in Java, Spring Boot, distributed systems, enterprise integration, production reliability, and AI engineering tooling. Experience at Kuehne+Nagel, Bolt (Taxify), and Oracle.">
-    <style>
-    :root { --ink: #1f2937; --muted: #4b5563; --accent: #4f46e5; --accent-soft: #eef2ff; --line: #e5e7eb; --paper: #f9fafb; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.6; }
-    a { color: var(--accent); }
-    h1, h2, h3 { line-height: 1.25; }
-    .container { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; }
-    .hero { background: linear-gradient(135deg, #8b5cf6, #4f46e5); color: #fff; padding: 4rem 0; }
-    .hero a { color: #fff; }
-    .hero-grid { display: grid; gap: 2.5rem; align-items: center; }
-    .hero h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); margin: 0 0 0.5rem; }
-    .hero-title { font-size: 1.2rem; font-weight: 600; margin: 0 0 0.25rem; }
-    .hero-location, .hero-summary { margin: 0.25rem 0; opacity: 0.92; }
-    .photo { display: block; width: 100%; max-width: 280px; height: auto; margin: 0 auto; border-radius: 1rem; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25); }
-    .chips { list-style: none; margin: 1rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .chips li { padding: 0.2rem 0.75rem; border-radius: 999px; background: var(--accent-soft); color: #3730a3; font-size: 0.875rem; }
-    .chips-hero li { background: rgba(255, 255, 255, 0.18); color: #fff; }
-    .chip-muted { background: #f3f4f6 !important; color: var(--muted) !important; }
-    .contact-links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
-    .section { padding: 3rem 0; }
-    .section h2 { font-size: 1.75rem; margin: 0 0 1.25rem; }
-    .intro, .legend, .meta { color: var(--muted); }
-    .intro, .legend { margin: 0 0 1rem; }
-    .meta { font-size: 0.9rem; margin: 0.25rem 0; }
-    .grid { display: grid; gap: 1rem; }
-    .stack { display: grid; gap: 1rem; }
-    .card { background: #fff; border: 1px solid var(--line); border-radius: 0.75rem; padding: 1.25rem 1.5rem; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); }
-    .card h3 { font-size: 1.1rem; margin: 0 0 0.25rem; }
-    .card p { margin: 0.35rem 0; }
-    .card ul { margin: 0.5rem 0; padding-left: 1.25rem; }
-    .company { font-weight: 600; color: var(--muted); }
-    .subhead { font-size: 1.1rem; margin: 2rem 0 0.75rem; }
-    details.card summary { cursor: pointer; font-weight: 600; }
-    details.card[open] summary { margin-bottom: 0.5rem; }
-    .plain { list-style: none; padding: 0; margin: 0; }
-    .footer { background: #111827; color: #d1d5db; padding: 2rem 0; }
-    .footer a { color: #c7d2fe; }
-    .footer p { margin: 0.25rem 0; }
-    @media (min-width: 768px) {
-        .hero-grid { grid-template-columns: 1.4fr 1fr; }
-        .grid { grid-template-columns: repeat(2, 1fr); }
-        .two-up { grid-template-columns: repeat(2, 1fr); }
-    }
-    .two-up { display: grid; gap: 1rem; }
-    @media (prefers-reduced-motion: no-preference) {
-        .card { transition: box-shadow 0.2s ease; }
-        .card:hover { box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08); }
-    }
-    </style>
+    <link rel="canonical" href="https://stden.github.io/">
+    <meta name="theme-color" content="#111d32">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Denis Stepulenok — Senior Software Engineer">
+    <meta property="og:description" content="Java, distributed systems and reliable software engineering. Experience and personal projects in Tallinn, Estonia.">
+    <meta property="og:url" content="https://stden.github.io/">
+    <meta property="og:image" content="https://stden.github.io/assets/images/photo.jpg">
+    <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
 
-    <header class="hero">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="#top">
+                <span class="brand-mark" aria-hidden="true">DS</span>
+                <span>Denis Stepulenok</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="#expertise">Expertise</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="tools.html">Tools</a></li>
+                </ul>
+            </nav>
+            <a class="nav-contact" href="mailto:super.denis@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-heading">
         <div class="container hero-grid">
-            <div>
-                <h1>Denis Stepulenok</h1>
-                <p class="hero-title">Senior Software Engineer | Java, Distributed Systems &amp; AI Engineering</p>
-                <p class="hero-location">Tallinn, Estonia</p>
+            <div class="hero-copy">
+                <p class="eyebrow hero-location"><span class="location-dot" aria-hidden="true"></span>Tallinn, Estonia · Engineering portfolio</p>
+                <h1 id="hero-heading">Denis Stepulenok</h1>
+                <p class="hero-title">Senior Software Engineer<br>Java, Distributed Systems &amp; AI Engineering</p>
                 <p class="hero-summary">Senior Software Engineer specialising in Java backend development, distributed systems, event-driven architecture, enterprise integration, and production reliability. Professional experience at Kuehne+Nagel, Oracle, and Taxify (Bolt), complemented by independent open-source work in Python, Rust, semantic search, and AI engineering tools.</p>
-                <ul class="chips chips-hero"><li>Java (6–25)</li><li>Spring Boot</li><li>Distributed Systems</li><li>RabbitMQ &amp; Kafka</li><li>PostgreSQL &amp; Oracle</li><li>Docker &amp; Kubernetes</li><li>Python &amp; Rust</li><li>AI / MCP</li></ul>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="https://stden.github.io/CV/assets/pdf/Denis-Stepulenok-Senior-Java-Engineer.pdf">Download Java résumé <span aria-hidden="true">↓</span></a>
+                    <a class="button button-outline" href="https://stden.github.io/CV/">Full CV &amp; case studies <span aria-hidden="true">↗</span></a>
+                </div>
+                <ul class="chips chips-hero" aria-label="Core technologies"><li>Java &amp; JVM</li><li>Spring Boot</li><li>Distributed Systems</li><li>RabbitMQ &amp; Kafka</li><li>PostgreSQL &amp; Oracle</li><li>Docker &amp; Kubernetes</li><li>Python &amp; Rust</li><li>AI / MCP</li></ul>
                 <ul class="contact-links">
                     <li><a href="mailto:super.denis@gmail.com">super.denis@gmail.com</a></li>
                     <li><a href="https://www.linkedin.com/in/denis-stepulenok-2149b514/">LinkedIn</a></li>
@@ -73,15 +57,33 @@
                     <li><a href="https://t.me/stdenx">Telegram @stdenx</a></li>
                 </ul>
             </div>
-            <img class="photo" src="assets/images/photo.jpg" alt="Portrait of Denis Stepulenok, Senior Software Engineer" width="363" height="480">
+            <figure class="portrait-card">
+                <div class="portrait-frame">
+                    <img class="photo" src="assets/images/photo.jpg" alt="Portrait of Denis Stepulenok, Senior Software Engineer" width="363" height="480">
+                </div>
+                <figcaption>
+                    <span class="portrait-caption-title">Denis Stepulenok</span>
+                    <span>Backend engineering · Tallinn</span>
+                </figcaption>
+            </figure>
         </div>
-    </header>
-
-    <section class="section" id="expertise">
         <div class="container">
-            <h2>Areas of expertise</h2>
+            <ul class="career-strip" aria-label="Selected career experience">
+                <li><span class="career-value">8+ years</span><span>Java engineering at Kuehne+Nagel</span></li>
+                <li><span class="career-value">Bolt (Taxify)</span><span>High-load backend services</span></li>
+                <li><span class="career-value">Oracle</span><span>JDK Core quality engineering</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section" id="expertise" aria-labelledby="expertise-heading">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow section-index">01 / Engineering focus</p>
+                <h2 id="expertise-heading">Areas of expertise</h2>
+            </div>
             <div class="grid">
-                <article class="card"><h3>Java &amp; JVM Engineering</h3><p>Enterprise backend services across Java versions from Java 6 to Java 25 using Spring Framework, Spring Boot, JPA/Hibernate, and JVM internals spanning concurrency, class loading, and the Java Memory Model.</p></article>
+                <article class="card"><h3>Java &amp; JVM Engineering</h3><p>Enterprise backend services on Java LTS releases, including legacy migration, using Spring Framework, Spring Boot, JPA/Hibernate, and JVM internals spanning concurrency, class loading, and the Java Memory Model.</p></article>
                 <article class="card"><h3>Distributed Systems</h3><p>Designing reliable backend workloads, fine-grained concurrency utilities, and idempotent cross-store pipelines with deterministic keys and replay-safe checkpoint semantics.</p></article>
                 <article class="card"><h3>Event-Driven Architecture</h3><p>Working with asynchronous messaging brokers, bounded consumer concurrency, transactional outbox patterns, and explicit retry or dead-letter error handling.</p></article>
                 <article class="card"><h3>Enterprise Integration</h3><p>Building backend integration services connecting upstream and downstream systems via REST APIs, messaging queues, structured data transformations, and relational databases.</p></article>
@@ -92,19 +94,22 @@
         </div>
     </section>
 
-    <section class="section" id="experience">
+    <section class="section" id="experience" aria-labelledby="experience-heading">
         <div class="container">
-            <h2>Experience</h2>
-            <div class="stack">
-            <article class="card">
+            <div class="section-heading">
+                <p class="eyebrow section-index">02 / Professional history</p>
+                <h2 id="experience-heading">Experience</h2>
+            </div>
+            <div class="stack experience-timeline">
+            <article class="card experience-card">
                 <h3>Senior Java Developer</h3>
                 <p class="company"><a href="https://www.kuehne-nagel.com/">Kuehne+Nagel</a></p>
-                <p class="meta">May 2018 – Present · Tallinn, Estonia</p>
+                <p class="meta">May 2018 – November 2026 · Tallinn, Estonia</p>
                 <p>Senior backend engineer developing and maintaining enterprise Java backend applications, distributed integration workloads, and automated deployment pipelines.</p>
                 <ul><li>Developed and maintained enterprise Java backend applications across multiple Java LTS releases using Spring Framework and Spring Boot.</li><li>Worked with distributed, asynchronous, and event-driven systems to support reliable enterprise integration solutions.</li><li>Integrated relational databases (PostgreSQL and Oracle Database) using SQL, JPA, and Hibernate.</li><li>Implemented automated unit and integration tests with JUnit, Mockito, JMockit, and EasyMock.</li><li>Contributed to CI/CD automation, containerised deployments, and application modernisation using Maven, Jenkins, GitLab, Docker, and Kubernetes.</li><li>Supported production reliability, troubleshooting, and operational scripting with Python.</li></ul>
-                <ul class="chips"><li>Java (6–25)</li><li>Spring Framework</li><li>Spring Boot</li><li>RabbitMQ</li><li>JPA / Hibernate</li><li>PostgreSQL</li><li>Oracle Database</li><li>SQL</li><li>Maven</li><li>Docker</li><li>Kubernetes</li><li>Jenkins</li><li>GitLab</li><li>Git</li><li>Mockito</li><li>JMockit</li><li>EasyMock</li></ul>
+                <ul class="chips"><li>Java LTS / JVM</li><li>Spring Framework</li><li>Spring Boot</li><li>RabbitMQ</li><li>JPA / Hibernate</li><li>PostgreSQL</li><li>Oracle Database</li><li>SQL</li><li>Maven</li><li>Docker</li><li>Kubernetes</li><li>Jenkins</li><li>GitLab</li><li>Git</li><li>Mockito</li><li>JMockit</li><li>EasyMock</li></ul>
             </article>
-            <article class="card">
+            <article class="card experience-card">
                 <h3>Senior Backend Developer</h3>
                 <p class="company"><a href="https://bolt.eu/">Taxify (now Bolt)</a></p>
                 <p class="meta">May 2017 – May 2018 · Tallinn, Estonia</p>
@@ -112,7 +117,7 @@
                 <ul><li>Developed and maintained high-load Node.js microservices and REST APIs in TypeScript and JavaScript.</li><li>Built supporting administrative web tools with PHP, MySQL, Nginx, HTML, and CSS.</li><li>Worked with containerised deployments, caching, relational and graph data stores, and cloud infrastructure.</li></ul>
                 <ul class="chips"><li>Node.js</li><li>TypeScript</li><li>JavaScript</li><li>REST APIs</li><li>Microservices</li><li>Docker</li><li>Redis</li><li>MySQL</li><li>PHP</li></ul>
             </article>
-            <article class="card">
+            <article class="card experience-card">
                 <h3>SQE / Java Developer</h3>
                 <p class="company"><a href="https://www.oracle.com/">Oracle (Oracle Russia &amp; CIS)</a></p>
                 <p class="meta">January 2014 – May 2017 · Saint Petersburg</p>
@@ -162,37 +167,43 @@
         </div>
     </section>
 
-    <section class="section" id="skills">
+    <section class="section" id="skills" aria-labelledby="skills-heading">
         <div class="container">
-            <h2>Skills</h2>
+            <div class="section-heading">
+                <p class="eyebrow section-index">03 / Technical toolkit</p>
+                <h2 id="skills-heading">Skills</h2>
+            </div>
             <p class="legend">Muted chips: additional or independent-project experience, not core production work at a specific employer.</p>
             <div class="grid">
-                <article class="card"><h3>Core Expertise</h3><p>Primary enterprise backend engineering stack across production roles.</p><ul class="chips"><li class="">Java (6–25)</li><li class="">JVM &amp; Concurrency</li><li class="">Spring Framework</li><li class="">Spring Boot</li><li class="">Distributed Systems</li><li class="">Microservices</li><li class="">SQL</li><li class="">PostgreSQL</li><li class="">JPA / Hibernate</li><li class="">Enterprise Integration</li><li class="">Software Design &amp; Algorithms</li></ul></article>
-                <article class="card"><h3>Messaging &amp; Data</h3><p>Event streaming, AMQP brokering, relational databases, caching, and vector storage.</p><ul class="chips"><li class="">RabbitMQ</li><li class="chip-muted">Apache Kafka</li><li class="">Oracle Database</li><li class="chip-muted">Redis / Valkey</li><li class="chip-muted">Qdrant</li><li class="chip-muted">Vector Databases (pgvector, Weaviate)</li></ul></article>
-                <article class="card"><h3>Infrastructure &amp; DevOps</h3><p>Build pipelines, container orchestration, runtime administration, and monitoring.</p><ul class="chips"><li class="">Docker / Compose</li><li class="">Kubernetes / Helm</li><li class="">Jenkins</li><li class="">GitLab CI/CD</li><li class="chip-muted">GitHub Actions</li><li class="">Maven</li><li class="">Git</li><li class="chip-muted">AWS</li><li class="chip-muted">Terraform</li><li class="">Linux / systemd / bash</li><li class="chip-muted">Nginx / Caddy / Cloudflare</li><li class="chip-muted">Prometheus / Grafana</li></ul></article>
-                <article class="card"><h3>Additional Languages &amp; Frameworks</h3><p>Production polyglot backend/frontend delivery alongside personal systems programming.</p><ul class="chips"><li class="">Python (2 &amp; 3)</li><li class="chip-muted">Rust</li><li class="">TypeScript</li><li class="">Node.js</li><li class="chip-muted">Go (Gin, gRPC)</li><li class="chip-muted">React</li><li class="chip-muted">AngularJS</li><li class="chip-muted">Svelte / SvelteKit</li></ul></article>
+                <article class="card"><h3>Core Expertise</h3><p>Primary enterprise backend engineering stack across production roles.</p><ul class="chips"><li >Java LTS / JVM</li><li >JVM &amp; Concurrency</li><li >Spring Framework</li><li >Spring Boot</li><li >Distributed Systems</li><li >Microservices</li><li >SQL</li><li >PostgreSQL</li><li >JPA / Hibernate</li><li >Enterprise Integration</li><li >Software Design &amp; Algorithms</li></ul></article>
+                <article class="card"><h3>Messaging &amp; Data</h3><p>Event streaming, AMQP brokering, relational databases, caching, and vector storage.</p><ul class="chips"><li >RabbitMQ</li><li class="chip-muted">Apache Kafka</li><li >Oracle Database</li><li class="chip-muted">Redis / Valkey</li><li class="chip-muted">Qdrant</li><li class="chip-muted">Vector Databases (pgvector, Weaviate)</li></ul></article>
+                <article class="card"><h3>Infrastructure &amp; DevOps</h3><p>Build pipelines, container orchestration, runtime administration, and monitoring.</p><ul class="chips"><li >Docker / Compose</li><li >Kubernetes / Helm</li><li >Jenkins</li><li >GitLab CI/CD</li><li class="chip-muted">GitHub Actions</li><li >Maven</li><li >Git</li><li class="chip-muted">AWS</li><li class="chip-muted">Terraform</li><li >Linux / systemd / bash</li><li class="chip-muted">Nginx / Caddy / Cloudflare</li><li class="chip-muted">Prometheus / Grafana</li></ul></article>
+                <article class="card"><h3>Additional Languages &amp; Frameworks</h3><p>Production polyglot backend/frontend delivery alongside personal systems programming.</p><ul class="chips"><li >Python (2 &amp; 3)</li><li class="chip-muted">Rust</li><li >TypeScript</li><li >Node.js</li><li class="chip-muted">Go (Gin, gRPC)</li><li class="chip-muted">React</li><li class="chip-muted">AngularJS</li><li class="chip-muted">Svelte / SvelteKit</li></ul></article>
                 <article class="card"><h3>AI Engineering</h3><p>Personal projects and AI-assisted software delivery workflows.</p><ul class="chips"><li class="chip-muted">Model Context Protocol (MCP, Streamable HTTP, OAuth 2.1 + PKCE + DCR)</li><li class="chip-muted">RAG / Embeddings / Semantic Search</li><li class="chip-muted">Local LLMs / Ollama</li><li class="chip-muted">Large Language Models (Claude, GPT, Gemini, Grok)</li><li class="chip-muted">AI-Assisted Development (Claude Code, Codex, Copilot, Gemini)</li></ul></article>
-                <article class="card"><h3>Quality Engineering</h3><p>Automated verification, mocking frameworks, BDD/E2E testing, and CI gates.</p><ul class="chips"><li class="">JUnit</li><li class="">Mockito / JMockit / EasyMock</li><li class="">Test-Driven Development (TDD)</li><li class="">Integration &amp; E2E Testing</li><li class="chip-muted">Cucumber / Gherkin (BDD)</li><li class="chip-muted">Playwright / Selenide / pytest / Axe</li><li class="">Continuous Integration</li></ul></article>
+                <article class="card"><h3>Quality Engineering</h3><p>Automated verification, mocking frameworks, BDD/E2E testing, and CI gates.</p><ul class="chips"><li >JUnit</li><li >Mockito / JMockit / EasyMock</li><li >Test-Driven Development (TDD)</li><li >Integration &amp; E2E Testing</li><li class="chip-muted">Cucumber / Gherkin (BDD)</li><li class="chip-muted">Playwright / Selenide / pytest / Axe</li><li >Continuous Integration</li></ul></article>
             </div>
         </div>
     </section>
 
-    <section class="section" id="projects">
+    <section class="section" id="projects" aria-labelledby="projects-heading">
         <div class="container">
-            <h2>Projects</h2>
+            <div class="section-heading">
+                <p class="eyebrow section-index">04 / Public work</p>
+                <h2 id="projects-heading">Projects</h2>
+            </div>
             <p class="intro">Personal projects on GitHub.</p>
             <div class="grid">
-                <article class="card"><h3><a href="https://github.com/stden/pythorust_tg">pythorust_tg</a></h3><p class="meta">Rust · Python · Gherkin · <a href="https://github.com/stden/pythorust_tg/blob/main/README.md">README</a></p><p>Rust-first Telegram automation toolkit featuring chat exports, AI auto-responder, LightRAG indexing, ops helpers (HTTP bench, k8s/site monitoring), and Python MCP/analysis modules.</p></article>
-                <article class="card"><h3><a href="https://github.com/stden/FunnyFileManager">FunnyFileManager</a></h3><p class="meta">Rust · TypeScript · Gherkin · <a href="https://github.com/stden/FunnyFileManager/blob/main/README.md">README</a></p><p>High-performance dual-panel terminal file manager (ffm) built in Rust with ratatui, inspired by Far Manager and Norton Commander, backed by BDD tests.</p></article>
-                <article class="card"><h3><a href="https://github.com/stden/RustShot">RustShot</a></h3><p class="meta">Rust · Gherkin · Python · <a href="https://github.com/stden/RustShot/blob/main/README.md">README</a></p><p>Fast desktop engineering utility for instant screenshot capture and H.264 MP4 screen recording.</p></article>
-                <article class="card"><h3><a href="https://github.com/stden/SonarQubeChecker">SonarQubeChecker</a></h3><p class="meta">Python · Rust · Gherkin · <a href="https://github.com/stden/SonarQubeChecker/blob/main/README.md">README</a></p><p>Automated quality-gate checker querying SonarCloud / SonarQube metrics for bugs, code smells, and quality gate status.</p></article>
-                <article class="card"><h3><a href="https://github.com/stden/EntityLocker">EntityLocker</a></h3><p class="meta">Java · <a href="https://github.com/stden/EntityLocker/blob/main/README.md">README</a></p><p>Reusable Java concurrency utility providing fine-grained synchronization similar to row-level database locking keyed by entity IDs.</p></article>
-                <article class="card"><h3><a href="https://github.com/stden/JPA2">JPA2</a></h3><p class="meta">Java · <a href="https://github.com/stden/JPA2/blob/main/README.md">README</a></p><p>Spring Framework 6, Hibernate 6, and Jakarta Persistence 3.2 experiments and integration tests built with Maven and H2.</p></article>
+                <article class="card project-card"><p class="project-type">Java / Concurrency</p><h3><a href="https://github.com/stden/EntityLocker">EntityLocker</a></h3><p class="meta">Java · <a href="https://github.com/stden/EntityLocker/blob/main/README.md" aria-label="EntityLocker README">README ↗</a></p><p>Reusable Java concurrency utility providing fine-grained synchronization similar to row-level database locking keyed by entity IDs.</p></article>
+                <article class="card project-card"><p class="project-type">Java / Persistence</p><h3><a href="https://github.com/stden/JPA2">JPA2</a></h3><p class="meta">Java · <a href="https://github.com/stden/JPA2/blob/main/README.md" aria-label="JPA2 README">README ↗</a></p><p>Spring Framework 6, Hibernate 6, and Jakarta Persistence 3.2 experiments and integration tests built with Maven and H2.</p></article>
+                <article class="card project-card"><p class="project-type">Rust / Python / AI</p><h3><a href="https://github.com/stden/pythorust_tg">pythorust_tg</a></h3><p class="meta">Rust · Python · Gherkin · <a href="https://github.com/stden/pythorust_tg/blob/main/README.md" aria-label="pythorust_tg README">README ↗</a></p><p>Rust-first Telegram automation toolkit featuring chat exports, AI auto-responder, LightRAG indexing, ops helpers (HTTP bench, k8s/site monitoring), and Python MCP/analysis modules.</p></article>
+                <article class="card project-card"><p class="project-type">Quality / Automation</p><h3><a href="https://github.com/stden/SonarQubeChecker">SonarQubeChecker</a></h3><p class="meta">Python · Rust · Gherkin · <a href="https://github.com/stden/SonarQubeChecker/blob/main/README.md" aria-label="SonarQubeChecker README">README ↗</a></p><p>Automated quality-gate checker querying SonarCloud / SonarQube metrics for bugs, code smells, and quality gate status.</p></article>
+                <article class="card project-card"><p class="project-type">Rust / Terminal UI</p><h3><a href="https://github.com/stden/FunnyFileManager">FunnyFileManager</a></h3><p class="meta">Rust · TypeScript · Gherkin · <a href="https://github.com/stden/FunnyFileManager/blob/main/README.md" aria-label="FunnyFileManager README">README ↗</a></p><p>High-performance dual-panel terminal file manager (ffm) built in Rust with ratatui, inspired by Far Manager and Norton Commander, backed by BDD tests.</p></article>
+                <article class="card project-card"><p class="project-type">Rust / Desktop</p><h3><a href="https://github.com/stden/RustShot">RustShot</a></h3><p class="meta">Rust · Gherkin · Python · <a href="https://github.com/stden/RustShot/blob/main/README.md" aria-label="RustShot README">README ↗</a></p><p>Fast desktop engineering utility for instant screenshot capture and H.264 MP4 screen recording.</p></article>
             </div>
         </div>
     </section>
 
-    <section class="section" id="education">
+    <section class="section" id="education" aria-label="Education and languages">
         <div class="container two-up">
             <div class="card">
                 <h2>Education</h2>
@@ -200,16 +211,28 @@
             </div>
             <div class="card">
                 <h2>Languages &amp; interests</h2>
-                <ul class="plain"><li><strong>Russian</strong> — Native</li><li><strong>English</strong> — Intermediate</li></ul>
+                <ul class="plain"><li><strong>Russian</strong> — Native</li><li><strong>English</strong> — Upper Intermediate (B2)</li><li><strong>Estonian</strong> — Basic</li></ul>
                 <p>Programming Olympiad · Travelling</p>
             </div>
         </div>
     </section>
 
-    <footer class="footer">
+    </main>
+    <footer class="footer" id="contact">
         <div class="container">
-            <p>Full portfolio with case studies and PDF résumés: <a href="https://stden.github.io/CV/">stden.github.io/CV</a></p>
-            <p>Browser tools (JSON formatter, Base64, hashes): <a href="tools.html">tools.html</a></p>
+            <div class="footer-grid">
+                <div>
+                    <p class="eyebrow">Contact</p>
+                    <h2>Let's discuss your engineering needs.</h2>
+                    <p>Denis Stepulenok · Tallinn, Estonia</p>
+                    <a class="button button-primary" href="mailto:super.denis@gmail.com">Email Denis <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="footer-resources">
+                    <p>Full portfolio with case studies and PDF résumés: <a href="https://stden.github.io/CV/">stden.github.io/CV</a></p>
+                    <p>Browser tools (JSON formatter, Base64, hashes): <a href="tools.html">tools.html</a></p>
+                    <a class="back-top" href="#top">Back to top ↑</a>
+                </div>
+            </div>
         </div>
     </footer>
 </body>
